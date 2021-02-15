@@ -4,4 +4,4 @@ Tensors are mathematical representations of physical entities that can be charac
 
 **What did you notice about the computations that you ran in the TensorFlow programs in the tutorial?**
 
-....Pending......
+I'm still trying to grasp what exactly TensorFlow does with data in the bigger picture of things. At the moment, my understanding is a little vague.
