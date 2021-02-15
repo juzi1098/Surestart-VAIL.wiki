@@ -15,5 +15,5 @@ https://www.flir.com/oem/adas/adas-dataset-form/
 
 **Solution Development**
 
-For this problem, I would try using a feed forward neural network since I would have to train the algorithm (supervised learning) on the inputs, traffic light being red or yellow and the speed of a vehicle being above a certain threshold which predicts it is not going to stop/slow down, to get the correct output which is the AI system receiving a signal to enable the emergency brake. 
+For this problem, I would try using a feed forward neural network since I would have to train the algorithm (supervised learning) on the inputs, traffic light being red or yellow and the speed of a vehicle being above a certain threshold which predicts it is not going to stop/slow down, to get the correct output which is the AI system of the car receiving a signal to enable the emergency brake. 
 
