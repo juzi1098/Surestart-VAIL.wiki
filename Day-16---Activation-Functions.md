@@ -1,0 +1,3 @@
+**Write a reflection piece on the advantages of the Rectified Linear activation function, along with one use case. **
+
+The Rectified Linear activation function (ReLU) is capable of overcoming the limitations of other models such as vanishing gradients that make deep models harder to train. It is also easy to implement since it only requires a max() function unlike the tanh and sigmoid activation functions which require exponential functions. Since ReLU closely resembles linear behavior, this contributes to easier training for deep models. One use case would be with a regression problem.  
