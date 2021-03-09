@@ -2,7 +2,7 @@
 
 Infrared sensors are placed within the pavement to communicate the presence of vehicles to traffic signals. The sensors emit low infrared energy to detect vehicles in the area. When the energy is interrupted by the presence of a vehicle, it sends out a pulse to the traffic signal to change the light. 
 
-One solution I thought of on a previous group project was a future where cars where involved in the communication stated above. A safer world where AI systems of modern cars communicated with the sensors and the traffic signals to enable an emergency brake system if the driver accidently drives forward on a red light, thus lessening the occurrence of accidents. I believe the FLIR Thermal Dataset could be useful for this. 
+One solution I thought of on a previous group project was a future where cars are involved in the communication stated above. A safer world where AI systems of modern cars communicated with the sensors and the traffic signals to enable an emergency brake system if the driver accidently drives forward on a red light, thus lessening the occurrence of accidents. I believe the FLIR Thermal Dataset could be useful for this. 
 
 Link to sensor information:
 
